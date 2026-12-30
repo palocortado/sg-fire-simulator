@@ -121,8 +121,8 @@ body:not(.global-usd) .usd-tip { display: none !important; }
 body.global-usd .usd-only { animation: v6-fade-in 0.35s ease-out; }
 
 /* V6: Advanced block inside a step card */
-.adv-block { margin-top: 1rem; padding: 0.85rem 0.85rem 0.25rem; border-left: 3px solid #7c3aed; background: #faf5ff; border-radius: 0 8px 8px 0; }
-.adv-tag { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: #6d28d9; margin-bottom: 0.5rem; }
+.more-block { margin-top: 1rem; padding: 0.85rem 0.85rem 0.25rem; border-left: 3px solid #7c3aed; background: #faf5ff; border-radius: 0 8px 8px 0; }
+.more-tag { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: #6d28d9; margin-bottom: 0.5rem; }
 
 /* V6: Section headings, notes, notices */
 .section-h4 { margin-bottom: 0.75rem; color: var(--text-main); font-size: 0.95rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.25rem; }
